@@ -59,22 +59,6 @@ const CONFIG = {
                 "Opțiuni adaptate evenimentului",
                 "Ofertă personalizată"
             ]
-        },
-        
-        {
-            id: "nenumarate",
-            name: "Ore nenumarate",
-            price: 300,
-            popular: false,
-            description: "Numa' asa, daca e.",
-
-            features: [
-                "Cabină foto pe durata evenimentului",
-                "Fotografii nelimitate",
-                "Template personalizat",
-                "Recuzită inclusă",
-                "Asistență pe durata evenimentului"
-            ]
         }
 
     ],
