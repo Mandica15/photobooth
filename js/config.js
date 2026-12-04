@@ -16,48 +16,79 @@ const CONFIG = {
     packages: [
 
         {
-            id: "2-ore",
-            name: "2 ore",
-            price: 800,
-            description: "Perfect pentru evenimente mai restrânse.",
+            id: "scanteie",
+            name: "✨ Scânteie",
+            price: 649,
+            description: "Durată: 2 ore.",
 
             features: [
-                "Cabină foto timp de 2 ore",
-                "Fotografii nelimitate",
-                "Template personalizat",
-                "Recuzită inclusă",
-                "Asistență pe durata evenimentului"
+                "Fotografii imprimate",
+                "Magneți foto",
+                "Plicuri foto",
+                "Operator dedicat",
+                "Recuzită și accesorii",
+                "Fundal la alegere",
+                "Șablon foto personalizat",
+                "Galerie foto digitală",
+                "Album Guestbook: nu este inclus"
             ]
         },
 
         {
-            id: "4-ore",
-            name: "4 ore",
-            price: 1200,
+            id: "bucurie",
+            name: "💛 Bucurie",
+            price: 849,
+            description: "Durată: 3 ore.",
+
+            features: [
+                "Fotografii imprimate",
+                "Magneți foto",
+                "Plicuri foto",
+                "Operator dedicat",
+                "Recuzită și accesorii",
+                "Fundal la alegere",
+                "Șablon foto personalizat",
+                "Galerie foto digitală",
+                "Album Guestbook: nu este inclus"
+            ]
+        },
+
+        {
+            id: "magie",
+            name: "❤️ Magie",
+            price: 999,
             popular: true,
-            description: "Cea mai bună alegere pentru o petrecere completă.",
+            description: "Durată: 4 ore.",
 
             features: [
-                "Cabină foto timp de 4 ore",
-                "Fotografii nelimitate",
-                "Template personalizat",
-                "Recuzită inclusă",
-                "Asistență pe durata evenimentului"
+                "Fotografii imprimate",
+                "Magneți foto",
+                "Plicuri foto",
+                "Operator dedicat",
+                "Recuzită și accesorii",
+                "Fundal la alegere",
+                "Șablon foto personalizat",
+                "Galerie foto digitală",
+                "Album Guestbook: nu este inclus"
             ]
         },
 
         {
-            id: "personalizat",
-            name: "Personalizat",
-            price: null,
-            description: "Pentru evenimente cu cerințe speciale.",
+            id: "euforie",
+            name: "💎 Euforie",
+            price: 1399,
+            description: "Durată: 6 ore.",
 
             features: [
-                "Durată personalizată",
-                "Template personalizat",
-                "Recuzită inclusă",
-                "Opțiuni adaptate evenimentului",
-                "Ofertă personalizată"
+                "Fotografii imprimate",
+                "Magneți foto",
+                "Plicuri foto",
+                "Operator dedicat",
+                "Recuzită și accesorii",
+                "Fundal la alegere",
+                "Șablon foto personalizat",
+                "Galerie foto digitală",
+                "Album Guestbook inclus"
             ]
         }
 
