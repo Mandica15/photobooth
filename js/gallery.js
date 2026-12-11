@@ -191,7 +191,8 @@ document.addEventListener("DOMContentLoaded", async () => {
                 document.createElement("img");
 
             image.src = template.image;
-            image.alt = template.name;
+            image.alt =
+                `Model ${template.name} pentru evenimente Emoții Foto`;
             image.loading = "lazy";
             imageContainer.appendChild(image);
 
