@@ -1485,6 +1485,13 @@ body.lightbox-open {
     min-width: 0;
 }
 
+.form-group input,
+.form-group select {
+    height: 54px;
+
+    box-sizing: border-box;
+}
+
 .form-group-full,
 .form-submit {
     grid-column: 1 / -1;
