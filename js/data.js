@@ -22,18 +22,6 @@
         ],
         panel: [
             {
-                id: "panou-01",
-                name: "Panou 01",
-                category: "panou",
-                image: "assets/images/panouri/panou-01.png"
-            },
-            {
-                id: "panou-02",
-                name: "Panou 02",
-                category: "panou",
-                image: "assets/images/panouri/panou-02.png"
-            },
-            {
                 id: "panou-argintiu",
                 name: "Panou argintiu",
                 category: "panou",
