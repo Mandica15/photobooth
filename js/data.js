@@ -32,6 +32,30 @@
                 name: "Panou 02",
                 category: "panou",
                 image: "assets/images/panouri/panou-02.png"
+            },
+            {
+                id: "panou-argintiu",
+                name: "Panou argintiu",
+                category: "panou",
+                image: "assets/images/panouri/panou-argintiu.png"
+            },
+            {
+                id: "panou-albastru-electric",
+                name: "Panou albastru electric",
+                category: "panou",
+                image: "assets/images/panouri/panou-albastru-electric.png"
+            },
+            {
+                id: "panou-somon",
+                name: "Panou somon",
+                category: "panou",
+                image: "assets/images/panouri/panou-somon.png"
+            },
+            {
+                id: "panou-verde",
+                name: "Panou verde",
+                category: "panou",
+                image: "assets/images/panouri/panou-verde.png"
             }
         ]
     };
