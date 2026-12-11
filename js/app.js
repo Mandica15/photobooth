@@ -81,7 +81,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     const updateGalleryVisibility = (hash = window.location.hash) => {
 
         const selectedGallery =
-            hash === "#modele" || hash === "#panouri"
+            hash === "#modele" ||
+            hash === "#panouri" ||
+            hash === "#recomandari"
                 ? hash.slice(1)
                 : null;
 
@@ -89,7 +91,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
             const isGallery =
                 section.id === "modele" ||
-                section.id === "panouri";
+                section.id === "panouri" ||
+                section.id === "recomandari";
 
             section.hidden = selectedGallery
                 ? section.id !== selectedGallery
@@ -173,9 +176,13 @@ document.addEventListener("DOMContentLoaded", async () => {
             const features =
                 packageItem.features
                     .map((feature) => {
+                        const notIncluded =
+                            /nu este inclus/i.test(feature);
 
                         return `
-                                <li>${escapeHTML(feature)}</li>
+                                <li class="${notIncluded ? "not-included" : "included"}">
+                                    ${escapeHTML(feature)}
+                                </li>
                         `;
 
                     })

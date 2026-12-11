@@ -75,9 +75,30 @@ document.addEventListener("DOMContentLoaded", () => {
                         document.createElement("option");
 
                     option.value = packageItem.id;
-                    option.textContent = packageItem.name;
+                    option.textContent =
+                        `${packageItem.name} — ${packageItem.description} · ${packageItem.price.toLocaleString("ro-RO")} lei`;
                     packageField.appendChild(option);
                 });
+
+                const eventTypeField =
+                    document.getElementById("eventType");
+
+                if (eventTypeField) {
+                    eventTypeField.addEventListener("change", () => {
+                        const eventType =
+                            eventTypeField.value;
+
+                        const recommendedPackage =
+                            packages.find((packageItem) =>
+                                Array.isArray(packageItem.eventTypes) &&
+                                packageItem.eventTypes.includes(eventType)
+                            );
+
+                        if (recommendedPackage) {
+                            packageField.value = recommendedPackage.id;
+                        }
+                    });
+                }
 
                 try {
                     const selections =

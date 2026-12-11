@@ -16,29 +16,16 @@ const CONFIG = {
     packages: [
 
         {
-            id: "scanteie",
-            name: "✨ Scânteie",
-            price: 649,
-            description: "Durată: 2 ore.",
-
-            features: [
-                "Fotografii imprimate",
-                "Magneți foto",
-                "Plicuri foto",
-                "Operator dedicat",
-                "Recuzită și accesorii",
-                "Fundal la alegere",
-                "Șablon foto personalizat",
-                "Galerie foto digitală",
-                "Album Guestbook: nu este inclus"
-            ]
-        },
-
-        {
             id: "bucurie",
             name: "💛 Bucurie",
             price: 849,
             description: "Durată: 3 ore.",
+            eventTypes: [
+                "Botez",
+                "Majorat",
+                "Cununie",
+                "Aniversare"
+            ],
 
             features: [
                 "Fotografii imprimate",
@@ -59,6 +46,10 @@ const CONFIG = {
             price: 999,
             popular: true,
             description: "Durată: 4 ore.",
+            eventTypes: [
+                "Nuntă",
+                "Corporate"
+            ],
 
             features: [
                 "Fotografii imprimate",
@@ -76,8 +67,11 @@ const CONFIG = {
         {
             id: "euforie",
             name: "💎 Euforie",
-            price: 1399,
+            price: 1449,
             description: "Durată: 6 ore.",
+            eventTypes: [
+                "Nuntă peste 120 invitați"
+            ],
 
             features: [
                 "Fotografii imprimate",

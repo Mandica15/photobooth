@@ -537,11 +537,115 @@ h2 {
     display: grid;
 
     grid-template-columns:
-        repeat(4, minmax(0, 1fr));
+        repeat(3, minmax(0, 1fr));
 
     gap: 16px;
 
     align-items: stretch;
+}
+
+/* =========================
+   RECOMMENDATIONS
+========================= */
+
+.recommendations {
+    padding: 88px 0;
+
+    background:
+        linear-gradient(135deg, rgba(198, 161, 91, 0.07), transparent 55%);
+}
+
+.recommendations[hidden] {
+    display: none;
+}
+
+.recommendations-container {
+    width: min(1200px, calc(100% - 40px));
+
+    margin: auto;
+}
+
+.recommendations-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.recommendation-card {
+    position: relative;
+
+    padding: 28px;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-large);
+    background: var(--color-white);
+
+    box-shadow: var(--shadow-soft);
+}
+
+.recommendation-featured {
+    border-color: rgba(198, 161, 91, 0.55);
+    background:
+        linear-gradient(180deg, var(--color-primary-light) 0%, var(--color-white) 48%);
+}
+
+.recommendation-duration {
+    display: inline-block;
+
+    margin-bottom: 14px;
+    padding: 7px 10px;
+
+    border-radius: 999px;
+    background: var(--color-primary-dark);
+
+    color: var(--color-white);
+
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.recommendation-card h3 {
+    margin: 0 0 20px;
+
+    font-size: 1.35rem;
+}
+
+.recommendation-details {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+    margin: 0;
+}
+
+.recommendation-details div {
+    padding-top: 14px;
+
+    border-top: 1px solid var(--color-border);
+}
+
+.recommendation-details dt {
+    margin-bottom: 5px;
+
+    color: var(--color-primary-dark);
+
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.recommendation-details dd {
+    margin: 0;
+
+    color: var(--color-text-light);
+
+    font-size: 0.88rem;
+    line-height: 1.55;
 }
 
 /* =========================
@@ -598,6 +702,7 @@ h2 {
 
     font-size: 0.88rem;
 }
+
 
 
 /* =========================
@@ -707,6 +812,12 @@ h2 {
     color: var(--color-primary-dark);
 
     font-weight: 700;
+}
+
+.package-features li.not-included::before {
+    content: "×";
+
+    color: #c33;
 }
 
 .package-select {
@@ -1899,6 +2010,26 @@ body.lightbox-open {
         margin: 18px 0;
 
         font-size: 2.4rem;
+    }
+
+    /* RECOMANDĂRI */
+
+    .recommendations {
+        padding: 70px 0;
+    }
+
+    .recommendations-container {
+        width: calc(100% - 30px);
+    }
+
+    .recommendations-grid {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+    .recommendation-card {
+        padding: 24px;
     }
 
 
