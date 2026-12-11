@@ -1492,22 +1492,6 @@ body.lightbox-open {
     box-sizing: border-box;
 }
 
-.form-group input[type="date"] {
-    display: block;
-
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-
-    overflow: hidden;
-}
-
-.form-group input[type="date"]::-webkit-date-and-time-value {
-    min-height: 54px;
-
-    text-align: left;
-}
-
 .form-group-full,
 .form-submit {
     grid-column: 1 / -1;
