@@ -1452,6 +1452,100 @@ body.lightbox-open {
     font-size: 1.05rem;
 }
 
+/* =========================
+   SITE FOOTER
+========================= */
+
+.site-footer {
+    padding: 58px 0 22px;
+
+    background: var(--color-text);
+    color: rgba(255, 255, 255, 0.76);
+}
+
+.site-footer-container {
+    width: min(1100px, calc(100% - 40px));
+
+    margin: auto;
+}
+
+.site-footer-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.8fr) minmax(0, 1fr);
+    gap: 48px;
+
+    padding-bottom: 38px;
+}
+
+.site-footer-logo {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.site-footer-brand p {
+    max-width: 390px;
+
+    font-size: 0.88rem;
+}
+
+.site-footer-brand .site-footer-area {
+    margin-top: 12px;
+
+    color: var(--color-white);
+    font-weight: 600;
+}
+
+.site-footer-nav,
+.site-footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 9px;
+}
+
+.site-footer-nav h2,
+.site-footer-contact h2 {
+    margin-bottom: 5px;
+
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.site-footer a:not(.site-footer-logo) {
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.86rem;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: var(--color-primary-light);
+}
+
+.site-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+
+    font-size: 0.78rem;
+}
+
 
 /* =========================
    CONTACT FORM
@@ -2206,6 +2300,26 @@ body.lightbox-open {
 
     .contact-intro {
         margin-bottom: 35px;
+    }
+
+    .site-footer {
+        padding-top: 42px;
+    }
+
+    .site-footer-container {
+        width: calc(100% - 30px);
+    }
+
+    .site-footer-main {
+        grid-template-columns: 1fr;
+        gap: 28px;
+
+        padding-bottom: 28px;
+    }
+
+    .site-footer-bottom {
+        flex-direction: column;
+        gap: 8px;
     }
 
     .contact-form {
